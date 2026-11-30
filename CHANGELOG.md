@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4
+
+- Store listing: four more search keywords. Nothing else changed.
+
 ## 0.2.3
 
 - The two links in the status bar menu (the usage guide and Paneherd) now carry a `utm_source=usage-meter` tag, so the site can tell which visits come from this extension. Nothing else changed.

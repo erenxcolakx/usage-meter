@@ -2,7 +2,7 @@
   "name": "usage-meter",
   "displayName": "Codex Usage & Claude Code Usage Meter",
   "description": "Your Codex and Claude Code usage limits (5-hour and weekly) in the status bar, with reset times and a warning before you run out. Reads local files only; no account, no telemetry.",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "publisher": "paneherd",
   "license": "MIT",
   "homepage": "https://paneherd.com",
@@ -37,7 +37,11 @@
     "weekly limit",
     "status bar",
     "claude code",
-    "codex"
+    "codex",
+    "claude usage",
+    "claude code status bar",
+    "claude code quota",
+    "codex quota"
   ],
   "icon": "media/icon.png",
   "main": "./dist/extension.js",
