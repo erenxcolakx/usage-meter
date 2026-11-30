@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.5
+
+- Codex limits: Codex's session log can also hold a limit for a single model (for example the Spark model), which can read 0% while your general limit does not. The meter could show that one as your usage. It now skips it and shows the newest report of your general limit among your recent sessions.
+
 ## 0.2.4
 
 - Store listing: four more search keywords. Nothing else changed.
